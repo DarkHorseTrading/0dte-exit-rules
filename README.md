@@ -1,6 +1,6 @@
 # 48 Exit Rules on the Same 210 0DTE Trades
 
-Data for the working paper by Travis Cralle, Founder, 4C Markets, LLC (December 27, 2026, version 1.0).
+Data for the working paper by Travis Cralle, Founder, 4C Markets, LLC (December 27, 2026, version 1.1).
 
 - **Paper (web):** https://darkhorsegex.com/exit-rules-study
 - **Paper (PDF):** [48-exit-rules-0dte.pdf](48-exit-rules-0dte.pdf)
@@ -42,6 +42,10 @@ We took 210 QQQ option trades that expire the same day (0DTE), kept every entry 
 - One instrument, one set of entries, 45 days. Two days made about half of K5's total.
 - Not included: entry times, position sizes, the rules of K5, and the settings of four in-house rules (marked "setting withheld").
 - 4C Markets, LLC owns K5 and intends to sell access to it.
+
+## Contact
+
+Questions about the paper or the data: [info@4c-markets.com](mailto:info@4c-markets.com)
 
 ## Cite
 
