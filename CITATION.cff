@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "48 Exit Rules on the Same 210 0DTE Trades"
+type: dataset
+authors:
+  - family-names: Cralle
+    given-names: Travis
+    affiliation: "4C Markets, LLC"
+version: "1.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+url: "https://darkhorsegex.com/exit-rules-study"
